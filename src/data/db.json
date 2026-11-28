@@ -1,0 +1,88 @@
+{
+  "profile": {
+    "name": "Bekzod Aliyev",
+    "bio": "Full-Stack Dasturchi & IT Kontent Muallifi. Yangi texnologiyalar va sun'iy intellekt ishqibozi.",
+    "avatarUrl": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=400&q=80",
+    "socials": {
+      "telegram": "https://t.me/bekzod_tech",
+      "instagram": "https://instagram.com/bekzod_dev",
+      "github": "https://github.com/bekzod",
+      "linkedin": "https://linkedin.com/in/bekzod",
+      "youtube": "https://youtube.com/@bekzod_tech"
+    }
+  },
+  "links": [
+    {
+      "id": "link-1",
+      "title": "Mening Shaxsiy Portfolio Saytim",
+      "url": "https://bekzod.dev",
+      "category": "Asosiy",
+      "icon": "Globe",
+      "featured": true,
+      "active": true,
+      "order": 1,
+      "clicks": 142,
+      "lastClickedAt": "2026-11-28T08:30:00.000Z"
+    },
+    {
+      "id": "link-2",
+      "title": "Telegram Kanalim (Dasturlash & IT Yangiliklar)",
+      "url": "https://t.me/bekzod_tech",
+      "category": "Ijtimoiy Tarmoqlar",
+      "icon": "Send",
+      "featured": false,
+      "active": true,
+      "order": 2,
+      "clicks": 230,
+      "lastClickedAt": "2026-11-28T09:10:00.000Z"
+    },
+    {
+      "id": "link-3",
+      "title": "GitHub: Ochiq Kodli Loyihalarim",
+      "url": "https://github.com/bekzod",
+      "category": "Loyihalar",
+      "icon": "Github",
+      "featured": false,
+      "active": true,
+      "order": 3,
+      "clicks": 95,
+      "lastClickedAt": "2026-11-27T14:20:00.000Z"
+    },
+    {
+      "id": "link-4",
+      "title": "YouTube: Veb-Dasturlash Darsliklari",
+      "url": "https://youtube.com/@bekzod_tech",
+      "category": "Ijtimoiy Tarmoqlar",
+      "icon": "Youtube",
+      "featured": false,
+      "active": true,
+      "order": 4,
+      "clicks": 180,
+      "lastClickedAt": "2026-11-28T07:15:00.000Z"
+    },
+    {
+      "id": "link-5",
+      "title": "LinkedIn: Kasbiy Faoliyat & Rezyume",
+      "url": "https://linkedin.com/in/bekzod",
+      "category": "Bog'lanish",
+      "icon": "Linkedin",
+      "featured": false,
+      "active": true,
+      "order": 5,
+      "clicks": 64,
+      "lastClickedAt": "2026-11-26T11:45:00.000Z"
+    },
+    {
+      "id": "link-6",
+      "title": "Telegram Botim (Foydali Dasturchi Asboblari)",
+      "url": "https://t.me/dev_toolkit_bot",
+      "category": "Loyihalar",
+      "icon": "Bot",
+      "featured": false,
+      "active": true,
+      "order": 6,
+      "clicks": 88,
+      "lastClickedAt": "2026-11-28T05:00:00.000Z"
+    }
+  ]
+}
